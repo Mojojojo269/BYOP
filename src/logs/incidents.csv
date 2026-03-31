@@ -1,0 +1,238 @@
+timestamp,status,details
+2026-03-31 15:29:26,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=53, dy=2"
+2026-03-31 15:29:27,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-76, dy=8"
+2026-03-31 15:29:30,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=78, dy=13"
+2026-03-31 15:29:32,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-81, dy=11"
+2026-03-31 15:29:45,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=73, dy=4"
+2026-03-31 15:29:46,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-103, dy=8"
+2026-03-31 15:29:50,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-86, dy=8"
+2026-03-31 15:29:51,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-86, dy=7"
+2026-03-31 15:29:51,SCREENSHOT_SAVED,screenshots/alert_20260331_152951.jpg
+2026-03-31 15:29:52,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=58, dy=0"
+2026-03-31 15:29:54,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=89, dy=0"
+2026-03-31 15:29:58,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=18, dy=-1 | Multiple faces detected"
+2026-03-31 15:30:01,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=92, dy=-2 | Multiple faces detected"
+2026-03-31 15:30:04,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=47, dy=15"
+2026-03-31 15:30:08,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=83, dy=2"
+2026-03-31 15:30:09,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=83, dy=3"
+2026-03-31 15:30:09,SCREENSHOT_SAVED,screenshots/alert_20260331_153009.jpg
+2026-03-31 15:30:11,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-98, dy=7"
+2026-03-31 15:30:12,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-82, dy=7"
+2026-03-31 15:30:12,SCREENSHOT_SAVED,screenshots/alert_20260331_153012.jpg
+2026-03-31 15:30:16,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=64, dy=-1"
+2026-03-31 15:30:17,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=28, dy=3"
+2026-03-31 15:30:17,SCREENSHOT_SAVED,screenshots/alert_20260331_153017.jpg
+2026-03-31 15:30:23,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=26, dy=15"
+2026-03-31 15:39:45,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=42, dy=-1"
+2026-03-31 15:39:46,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-86, dy=7"
+2026-03-31 15:39:47,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-34, dy=-11"
+2026-03-31 15:39:47,SCREENSHOT_SAVED,screenshots/alert_20260331_153947.jpg
+2026-03-31 15:39:50,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=32, dy=-1"
+2026-03-31 15:39:53,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=18, dy=-4"
+2026-03-31 15:39:55,SUSPICIOUS ACTIVITY,"Head direction: LEFT, DOWN | dx=-19, dy=25"
+2026-03-31 15:39:56,SUSPICIOUS ACTIVITY,"Head direction: LEFT, DOWN | dx=-35, dy=25"
+2026-03-31 15:39:57,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-57, dy=3"
+2026-03-31 15:39:57,SCREENSHOT_SAVED,screenshots/alert_20260331_153957.jpg
+2026-03-31 15:40:10,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-52, dy=4"
+2026-03-31 15:40:11,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-39, dy=11"
+2026-03-31 15:40:11,SCREENSHOT_SAVED,screenshots/alert_20260331_154011.jpg
+2026-03-31 15:40:12,SUSPICIOUS ACTIVITY,"Head direction: CENTER, DOWN | dx=-9, dy=25"
+2026-03-31 15:40:13,CHEATING ALERT,"Head direction: CENTER, DOWN | dx=-11, dy=24"
+2026-03-31 15:40:13,SCREENSHOT_SAVED,screenshots/alert_20260331_154013.jpg
+2026-03-31 15:40:18,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-45, dy=-2"
+2026-03-31 15:40:19,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-55, dy=-1"
+2026-03-31 15:40:19,SCREENSHOT_SAVED,screenshots/alert_20260331_154019.jpg
+2026-03-31 15:40:22,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-16, dy=14"
+2026-03-31 15:40:23,SUSPICIOUS ACTIVITY,"Head direction: CENTER, DOWN | dx=-7, dy=32"
+2026-03-31 15:40:24,CHEATING ALERT,"Head direction: CENTER, DOWN | dx=-7, dy=41"
+2026-03-31 15:40:24,SCREENSHOT_SAVED,screenshots/alert_20260331_154024.jpg
+2026-03-31 15:40:30,SUSPICIOUS ACTIVITY,No face detected
+2026-03-31 15:40:32,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-149, dy=9"
+2026-03-31 15:41:03,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=107, dy=6"
+2026-03-31 15:41:04,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=98, dy=4"
+2026-03-31 15:41:04,SCREENSHOT_SAVED,screenshots/alert_20260331_154104.jpg
+2026-03-31 15:41:08,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=72, dy=0"
+2026-03-31 15:41:09,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=89, dy=-4"
+2026-03-31 15:41:09,SCREENSHOT_SAVED,screenshots/alert_20260331_154109.jpg
+2026-03-31 15:42:38,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=23, dy=1"
+2026-03-31 15:42:40,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=30, dy=-13"
+2026-03-31 15:42:41,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=30, dy=-10"
+2026-03-31 15:42:41,SCREENSHOT_SAVED,screenshots/alert_20260331_154241.jpg
+2026-03-31 15:42:42,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-48, dy=-5"
+2026-03-31 15:42:44,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=25, dy=-20"
+2026-03-31 17:00:21,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-90, dy=7"
+2026-03-31 17:00:23,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=80, dy=13"
+2026-03-31 17:00:26,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-18, dy=1"
+2026-03-31 17:00:27,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-17, dy=2"
+2026-03-31 17:00:28,SCREENSHOT_SAVED,screenshots/alert_20260331_170027.jpg
+2026-03-31 17:00:34,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=-2, dy=4"
+2026-03-31 17:00:35,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=-4, dy=3"
+2026-03-31 17:00:38,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=80, dy=6"
+2026-03-31 17:00:43,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=30, dy=19"
+2026-03-31 17:00:45,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, DOWN | dx=25, dy=22"
+2026-03-31 17:00:46,CHEATING ALERT,"Head direction: RIGHT, DOWN | dx=36, dy=26"
+2026-03-31 17:00:46,SCREENSHOT_SAVED,screenshots/alert_20260331_170046.jpg
+2026-03-31 17:00:51,SUSPICIOUS ACTIVITY,No face detected
+2026-03-31 17:00:52,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, DOWN | dx=182, dy=21"
+2026-03-31 17:00:53,SUSPICIOUS ACTIVITY,No face detected
+2026-03-31 17:00:54,CHEATING ALERT,No face detected
+2026-03-31 17:00:54,SCREENSHOT_SAVED,screenshots/alert_20260331_170054.jpg
+2026-03-31 17:00:57,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=180, dy=7"
+2026-03-31 17:00:58,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=71, dy=11 | Multiple faces detected"
+2026-03-31 17:00:58,SCREENSHOT_SAVED,screenshots/alert_20260331_170058.jpg
+2026-03-31 17:01:12,SUSPICIOUS ACTIVITY,No face detected
+2026-03-31 17:01:14,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=97, dy=-9"
+2026-03-31 17:01:15,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=73, dy=-9"
+2026-03-31 17:01:15,SCREENSHOT_SAVED,screenshots/alert_20260331_170115.jpg
+2026-03-31 17:01:17,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=84, dy=-11"
+2026-03-31 17:01:18,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=43, dy=-20"
+2026-03-31 17:01:18,SCREENSHOT_SAVED,screenshots/alert_20260331_170118.jpg
+2026-03-31 17:01:21,SUSPICIOUS ACTIVITY,No face detected
+2026-03-31 17:01:22,CHEATING ALERT,No face detected
+2026-03-31 17:01:22,SCREENSHOT_SAVED,screenshots/alert_20260331_170122.jpg
+2026-03-31 17:01:33,SUSPICIOUS ACTIVITY,"Head direction: LEFT, DOWN | dx=-31, dy=27"
+2026-03-31 17:01:34,SUSPICIOUS ACTIVITY,"Head direction: CENTER, DOWN | dx=1, dy=32"
+2026-03-31 17:01:40,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=5, dy=10"
+2026-03-31 17:01:42,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=2, dy=10"
+2026-03-31 17:01:44,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=-8, dy=7"
+2026-03-31 17:01:45,CHEATING ALERT,"Head direction: CENTER, CENTER | dx=-8, dy=7"
+2026-03-31 17:01:45,SCREENSHOT_SAVED,screenshots/alert_20260331_170145.jpg
+2026-03-31 17:01:49,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-17, dy=9"
+2026-03-31 17:01:50,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-31, dy=9"
+2026-03-31 17:01:51,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-25, dy=8"
+2026-03-31 17:01:51,SCREENSHOT_SAVED,screenshots/alert_20260331_170151.jpg
+2026-03-31 17:01:56,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-18, dy=5"
+2026-03-31 17:01:57,CHEATING ALERT,"Head direction: LEFT, CENTER | dx=-18, dy=-12"
+2026-03-31 17:01:57,SCREENSHOT_SAVED,screenshots/alert_20260331_170157.jpg
+2026-03-31 17:01:57,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=-15, dy=-1"
+2026-03-31 17:01:57,CHEATING ALERT,"Head direction: CENTER, CENTER | dx=-15, dy=2"
+2026-03-31 17:01:57,SCREENSHOT_SAVED,screenshots/alert_20260331_170157.jpg
+2026-03-31 17:02:00,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-20, dy=12"
+2026-03-31 17:02:01,SUSPICIOUS ACTIVITY,"Head direction: LEFT, CENTER | dx=-18, dy=7"
+2026-03-31 17:02:08,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=-5, dy=-2"
+2026-03-31 17:02:09,SUSPICIOUS ACTIVITY,"Head direction: CENTER, CENTER | dx=-6, dy=-5"
+2026-03-31 17:02:11,SUSPICIOUS ACTIVITY,"Head direction: RIGHT, CENTER | dx=87, dy=6"
+2026-03-31 17:02:12,CHEATING ALERT,"Head direction: RIGHT, CENTER | dx=97, dy=2"
+2026-03-31 17:02:12,SCREENSHOT_SAVED,screenshots/alert_20260331_170212.jpg
+2026-03-31 17:25:06,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-7, dy=16 | Eye: RIGHT | EyeSmooth=0.649 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:25:06,CHEATING ALERT,"Head: CENTER, CENTER | dx=-7, dy=16 | Eye: RIGHT | EyeSmooth=0.653 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:25:06,SCREENSHOT_SAVED,screenshots/alert_20260331_172506.jpg
+2026-03-31 17:25:09,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-14, dy=0 | Eye: CENTER | EyeSmooth=0.455 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.22"
+2026-03-31 17:25:09,CHEATING ALERT,"Head: CENTER, CENTER | dx=-15, dy=2 | Eye: CENTER | EyeSmooth=0.455 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.095"
+2026-03-31 17:25:09,SCREENSHOT_SAVED,screenshots/alert_20260331_172509.jpg
+2026-03-31 17:25:10,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-13, dy=2 | Eye: CENTER | EyeSmooth=0.474 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.351"
+2026-03-31 17:25:11,CHEATING ALERT,"Head: CENTER, CENTER | dx=-13, dy=1 | Eye: CENTER | EyeSmooth=0.48 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.366"
+2026-03-31 17:25:11,SCREENSHOT_SAVED,screenshots/alert_20260331_172511.jpg
+2026-03-31 17:25:11,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-13, dy=1 | Eye: CENTER | EyeSmooth=0.471 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.345"
+2026-03-31 17:25:11,CHEATING ALERT,"Head: CENTER, CENTER | dx=-12, dy=1 | Eye: CENTER | EyeSmooth=0.455 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.362"
+2026-03-31 17:25:11,SCREENSHOT_SAVED,screenshots/alert_20260331_172511.jpg
+2026-03-31 17:25:16,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-18, dy=8 | Eye: LEFT | EyeSmooth=0.265 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:25:16,CHEATING ALERT,"Head: LEFT, CENTER | dx=-18, dy=8 | Eye: LEFT | EyeSmooth=0.289 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:25:16,SCREENSHOT_SAVED,screenshots/alert_20260331_172516.jpg
+2026-03-31 17:25:16,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-18, dy=7 | Eye: CENTER | EyeSmooth=0.404 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:25:16,CHEATING ALERT,"Head: LEFT, CENTER | dx=-18, dy=6 | Eye: CENTER | EyeSmooth=0.441 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:25:16,SCREENSHOT_SAVED,screenshots/alert_20260331_172516.jpg
+2026-03-31 17:25:17,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-15, dy=3 | Eye: CENTER | EyeSmooth=0.523 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.006"
+2026-03-31 17:25:17,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-17, dy=3 | Eye: CENTER | EyeSmooth=0.466 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:25:18,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-16, dy=3 | Eye: CENTER | EyeSmooth=0.513 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.001"
+2026-03-31 17:25:19,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-9, dy=20 | Eye: CENTER | EyeSmooth=0.49 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.006"
+2026-03-31 17:25:20,SUSPICIOUS ACTIVITY,"Head: CENTER, DOWN | dx=-11, dy=41 | Eye: CENTER | EyeSmooth=0.502 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.023"
+2026-03-31 17:25:20,CHEATING ALERT,"Head: CENTER, DOWN | dx=-9, dy=53 | Eye: CENTER | EyeSmooth=0.445 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.053"
+2026-03-31 17:25:20,SCREENSHOT_SAVED,screenshots/alert_20260331_172520.jpg
+2026-03-31 17:25:22,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-26, dy=-5 | Eye: CENTER | EyeSmooth=0.47 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.049"
+2026-03-31 17:25:23,CHEATING ALERT,"Head: CENTER, CENTER | dx=-4, dy=3 | Eye: CENTER | EyeSmooth=0.485 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.085"
+2026-03-31 17:25:23,SCREENSHOT_SAVED,screenshots/alert_20260331_172523.jpg
+2026-03-31 17:25:25,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-13, dy=8 | Eye: CENTER | EyeSmooth=0.478 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.007"
+2026-03-31 17:25:26,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=47, dy=3 | Eye: LEFT | EyeSmooth=0.383 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.003"
+2026-03-31 17:25:26,CHEATING ALERT,"Head: RIGHT, CENTER | dx=17, dy=1 | Eye: CENTER | EyeSmooth=0.437 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:25:26,SCREENSHOT_SAVED,screenshots/alert_20260331_172526.jpg
+2026-03-31 17:25:28,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-4, dy=-3 | Eye: CENTER | EyeSmooth=0.492 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.007"
+2026-03-31 17:25:29,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-9, dy=-6 | Eye: CENTER | EyeSmooth=0.478 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.007"
+2026-03-31 17:25:29,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=43, dy=-2 | Eye: CENTER | EyeSmooth=0.426 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.005"
+2026-03-31 17:25:30,CHEATING ALERT,"Head: RIGHT, CENTER | dx=38, dy=0 | Eye: LEFT | EyeSmooth=0.378 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.003"
+2026-03-31 17:25:30,SCREENSHOT_SAVED,screenshots/alert_20260331_172530.jpg
+2026-03-31 17:25:30,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-63, dy=1 | Eye: CENTER | EyeSmooth=0.552 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.003"
+2026-03-31 17:33:43,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=18, dy=-3 | Eye: CALIBRATING | EyeSmooth=0.501 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:33:45,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=17, dy=-2 | Eye: CENTER | EyeSmooth=0.545 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:33:46,CHEATING ALERT,"Head: RIGHT, CENTER | dx=21, dy=-2 | Eye: CENTER | EyeSmooth=0.549 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.005"
+2026-03-31 17:33:46,SCREENSHOT_SAVED,screenshots/alert_20260331_173346.jpg
+2026-03-31 17:33:47,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-14, dy=-2 | Eye: CENTER | EyeSmooth=0.461 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.084"
+2026-03-31 17:33:48,CHEATING ALERT,"Head: CENTER, CENTER | dx=-13, dy=-2 | Eye: CENTER | EyeSmooth=0.445 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.014"
+2026-03-31 17:33:48,SCREENSHOT_SAVED,screenshots/alert_20260331_173348.jpg
+2026-03-31 17:36:21,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-11, dy=4 | Eye: CENTER | EyeSmooth=0.458 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.065"
+2026-03-31 17:36:22,CHEATING ALERT,"Head: CENTER, CENTER | dx=-8, dy=1 | Eye: CENTER | EyeSmooth=0.468 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.129"
+2026-03-31 17:36:22,SCREENSHOT_SAVED,screenshots/alert_20260331_173622.jpg
+2026-03-31 17:36:22,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=39, dy=2 | Eye: CENTER | EyeSmooth=0.428 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.006"
+2026-03-31 17:36:23,CHEATING ALERT,"Head: RIGHT, CENTER | dx=44, dy=5 | Eye: CENTER | EyeSmooth=0.441 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:36:23,SCREENSHOT_SAVED,screenshots/alert_20260331_173623.jpg
+2026-03-31 17:36:25,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=14, dy=7 | Eye: CENTER | EyeSmooth=0.463 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.005"
+2026-03-31 17:36:26,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-24, dy=13 | Eye: CENTER | EyeSmooth=0.442 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.005"
+2026-03-31 17:36:27,CHEATING ALERT,"Head: LEFT, DOWN | dx=-17, dy=22 | Eye: CENTER | EyeSmooth=0.488 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.006"
+2026-03-31 17:36:27,SCREENSHOT_SAVED,screenshots/alert_20260331_173627.jpg
+2026-03-31 17:36:27,SUSPICIOUS ACTIVITY,"Head: LEFT, DOWN | dx=-18, dy=27 | Eye: CENTER | EyeSmooth=0.49 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.003"
+2026-03-31 17:36:28,CHEATING ALERT,"Head: CENTER, DOWN | dx=-14, dy=24 | Eye: CENTER | EyeSmooth=0.457 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.001"
+2026-03-31 17:36:28,SCREENSHOT_SAVED,screenshots/alert_20260331_173628.jpg
+2026-03-31 17:36:31,SUSPICIOUS ACTIVITY,"Head: CENTER, DOWN | dx=0, dy=22 | Eye: CENTER | EyeSmooth=0.506 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:36:32,CHEATING ALERT,"Head: CENTER, DOWN | dx=-4, dy=21 | Eye: CENTER | EyeSmooth=0.509 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.001"
+2026-03-31 17:36:32,SCREENSHOT_SAVED,screenshots/alert_20260331_173632.jpg
+2026-03-31 17:36:35,SUSPICIOUS ACTIVITY,"Head: CENTER, DOWN | dx=-6, dy=21 | Eye: CENTER | EyeSmooth=0.468 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:36:37,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-30, dy=-5 | Eye: CENTER | EyeSmooth=0.466 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.007"
+2026-03-31 17:36:37,CHEATING ALERT,"Head: LEFT, CENTER | dx=-28, dy=-9 | Eye: CENTER | EyeSmooth=0.385 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.006"
+2026-03-31 17:36:37,SCREENSHOT_SAVED,screenshots/alert_20260331_173637.jpg
+2026-03-31 17:36:38,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-13, dy=-6 | Eye: CENTER | EyeSmooth=0.387 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.018"
+2026-03-31 17:36:39,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=14, dy=10 | Eye: CENTER | EyeSmooth=0.458 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.045"
+2026-03-31 17:36:39,CHEATING ALERT,"Head: CENTER, CENTER | dx=13, dy=8 | Eye: CENTER | EyeSmooth=0.461 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.005"
+2026-03-31 17:36:39,SCREENSHOT_SAVED,screenshots/alert_20260331_173639.jpg
+2026-03-31 17:36:43,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-18, dy=20 | Eye: CENTER | EyeSmooth=0.499 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.004"
+2026-03-31 17:36:46,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-13, dy=-1 | Eye: CENTER | EyeSmooth=0.451 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.013"
+2026-03-31 17:36:47,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-12, dy=1 | Eye: CENTER | EyeSmooth=0.492 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.006"
+2026-03-31 17:36:48,SUSPICIOUS ACTIVITY,"Head: LEFT, DOWN | dx=-20, dy=33 | Eye: CENTER | EyeSmooth=0.421 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.01"
+2026-03-31 17:36:48,SUSPICIOUS ACTIVITY,"Head: CENTER, DOWN | dx=-15, dy=36 | Eye: CENTER | EyeSmooth=0.45 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.011"
+2026-03-31 17:36:49,CHEATING ALERT,"Head: CENTER, DOWN | dx=-7, dy=36 | Eye: CENTER | EyeSmooth=0.467 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.01"
+2026-03-31 17:36:49,SCREENSHOT_SAVED,screenshots/alert_20260331_173649.jpg
+2026-03-31 17:36:58,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=16, dy=0 | Eye: CENTER | EyeSmooth=0.532 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:36:59,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=4, dy=5 | Eye: RIGHT | EyeSmooth=0.551 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:36:59,CHEATING ALERT,"Head: CENTER, CENTER | dx=5, dy=4 | Eye: RIGHT | EyeSmooth=0.552 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:36:59,SCREENSHOT_SAVED,screenshots/alert_20260331_173659.jpg
+2026-03-31 17:37:00,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=4, dy=5 | Eye: RIGHT | EyeSmooth=0.558 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:37:01,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=3, dy=5 | Eye: RIGHT | EyeSmooth=0.575 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.0"
+2026-03-31 17:37:01,CHEATING ALERT,"Head: CENTER, CENTER | dx=0, dy=6 | Eye: RIGHT | EyeSmooth=0.636 | Mouth: CLOSED | LipMotion: False | MouthSmooth=0.002"
+2026-03-31 17:37:01,SCREENSHOT_SAVED,screenshots/alert_20260331_173701.jpg
+2026-03-31 17:37:02,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-15, dy=-1 | Eye: CENTER | EyeSmooth=0.401 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.009"
+2026-03-31 17:37:06,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=5, dy=12 | Eye: CENTER | EyeSmooth=0.434 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.009"
+2026-03-31 17:37:07,CHEATING ALERT,"Head: CENTER, CENTER | dx=2, dy=16 | Eye: CENTER | EyeSmooth=0.455 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.046"
+2026-03-31 17:37:07,SCREENSHOT_SAVED,screenshots/alert_20260331_173707.jpg
+2026-03-31 17:37:07,SUSPICIOUS ACTIVITY,"Head: CENTER, DOWN | dx=-1, dy=28 | Eye: CENTER | EyeSmooth=0.491 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.031"
+2026-03-31 17:37:08,CHEATING ALERT,"Head: CENTER, DOWN | dx=0, dy=30 | Eye: CENTER | EyeSmooth=0.446 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.01"
+2026-03-31 17:37:08,SCREENSHOT_SAVED,screenshots/alert_20260331_173708.jpg
+2026-03-31 17:37:10,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-2, dy=3 | Eye: CENTER | EyeSmooth=0.47 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.013"
+2026-03-31 17:37:10,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-27, dy=5 | Eye: CENTER | EyeSmooth=0.446 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.174"
+2026-03-31 17:37:11,CHEATING ALERT,"Head: LEFT, CENTER | dx=-23, dy=5 | Eye: CENTER | EyeSmooth=0.452 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.534"
+2026-03-31 17:37:11,SCREENSHOT_SAVED,screenshots/alert_20260331_173711.jpg
+2026-03-31 17:37:13,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-10, dy=-3 | Eye: CENTER | EyeSmooth=0.477 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.008"
+2026-03-31 17:37:14,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-9, dy=-1 | Eye: CENTER | EyeSmooth=0.478 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.006"
+2026-03-31 17:37:15,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-4, dy=-7 | Eye: CENTER | EyeSmooth=0.483 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.008"
+2026-03-31 17:37:15,CHEATING ALERT,"Head: CENTER, CENTER | dx=-3, dy=-9 | Eye: CENTER | EyeSmooth=0.465 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.005"
+2026-03-31 17:37:15,SCREENSHOT_SAVED,screenshots/alert_20260331_173715.jpg
+2026-03-31 17:37:16,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-12, dy=5 | Eye: CENTER | EyeSmooth=0.488 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.01"
+2026-03-31 17:37:19,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-8, dy=8 | Eye: CENTER | EyeSmooth=0.467 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.003"
+2026-03-31 17:37:20,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-9, dy=8 | Eye: CENTER | EyeSmooth=0.467 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.003"
+2026-03-31 17:37:20,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-9, dy=9 | Eye: CENTER | EyeSmooth=0.448 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.005"
+2026-03-31 17:37:23,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-4, dy=0 | Eye: CENTER | EyeSmooth=0.464 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.068"
+2026-03-31 17:37:24,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-1, dy=18 | Eye: CENTER | EyeSmooth=0.47 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.005"
+2026-03-31 17:37:26,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=0, dy=5 | Eye: CENTER | EyeSmooth=0.468 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.007"
+2026-03-31 17:37:27,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-12, dy=13 | Eye: CENTER | EyeSmooth=0.473 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.056"
+2026-03-31 17:37:28,CHEATING ALERT,"Head: CENTER, CENTER | dx=-10, dy=15 | Eye: CENTER | EyeSmooth=0.454 | Mouth: OPEN | LipMotion: True | MouthSmooth=0.439"
+2026-03-31 17:37:28,SCREENSHOT_SAVED,screenshots/alert_20260331_173728.jpg
+2026-03-31 17:37:28,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=-8, dy=13 | Eye: CENTER | EyeSmooth=0.457 | Mouth: OPEN | LipMotion: False | MouthSmooth=0.447"
+2026-03-31 17:37:28,CHEATING ALERT,"Head: CENTER, CENTER | dx=-7, dy=15 | Eye: CENTER | EyeSmooth=0.463 | Mouth: OPEN | LipMotion: False | MouthSmooth=0.454"
+2026-03-31 17:37:28,SCREENSHOT_SAVED,screenshots/alert_20260331_173728.jpg
+2026-03-31 17:37:30,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=6, dy=9 | Eye: CENTER | EyeSmooth=0.471 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.1"
+2026-03-31 17:37:30,CHEATING ALERT,"Head: CENTER, CENTER | dx=6, dy=8 | Eye: CENTER | EyeSmooth=0.472 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.081"
+2026-03-31 17:37:30,SCREENSHOT_SAVED,screenshots/alert_20260331_173730.jpg
+2026-03-31 17:37:31,SUSPICIOUS ACTIVITY,"Head: LEFT, CENTER | dx=-36, dy=16 | Eye: CENTER | EyeSmooth=0.427 | Mouth: CLOSED | LipMotion: True | MouthSmooth=0.075"
+2026-03-31 17:46:25,SUSPICIOUS ACTIVITY,"Head: RIGHT, CENTER | dx=30, dy=11 | Eye: RIGHT | Mouth: CLOSED | LipMotion: False | Reason: Persistent right-side off-screen gaze | EyeSmooth=0.689 | MouthSmooth=0.002"
+2026-03-31 17:46:28,SUSPICIOUS ACTIVITY,"Head: CENTER, DOWN | dx=-10, dy=29 | Eye: CENTER | Mouth: CLOSED | LipMotion: False | Reason: Looking downward for too long | EyeSmooth=0.49 | MouthSmooth=0.006"
+2026-03-31 17:46:30,SUSPICIOUS ACTIVITY,"Head: CENTER, CENTER | dx=2, dy=8 | Eye: RIGHT | Mouth: CLOSED | LipMotion: False | Reason: Persistent right-side off-screen gaze | EyeSmooth=0.649 | MouthSmooth=0.0"
+2026-03-31 17:46:30,CHEATING ALERT,"Head: CENTER, CENTER | dx=1, dy=7 | Eye: RIGHT | Mouth: CLOSED | LipMotion: False | Reason: Persistent right-side off-screen gaze | EyeSmooth=0.658 | MouthSmooth=0.0"
+2026-03-31 17:46:30,SCREENSHOT_SAVED,screenshots/alert_20260331_174630.jpg
